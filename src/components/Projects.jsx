@@ -37,7 +37,7 @@ export default function Projects() {
                 </div>
 
                 <div className="imagen-proyecto">
-                    {/* Imagen pendiente */}
+                    {/* Imagenn */}
                 </div>
 
             </div>
@@ -45,7 +45,7 @@ export default function Projects() {
             <div className="proyecto">
 
                 <div className="imagen-proyecto">
-                    {/* Imagen pendiente */}
+                    {/* Imagenn */}
                 </div>
 
                 <div className="texto-proyecto">
