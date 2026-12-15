@@ -1,0 +1,46 @@
+.about {
+    background: var(--blanco);
+    color: var(--primary);
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 2.5rem;
+}
+
+.imagenes-about {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.caja-about {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.caja-about h3 {
+    color: var(--secondary);
+    font-size: 1.5rem;
+}
+
+.caja-about p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    flex: 1;
+}
+
+.foto-about {
+    width: 100%;
+    height: 250px;
+    background: var(--lavanda);
+    border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+    .imagenes-about {
+        flex-direction: column;
+    }
+}

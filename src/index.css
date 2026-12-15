@@ -1,0 +1,15 @@
+:root {
+    --primary: #302344;
+    --secondary: #67478D;
+    --lavanda: #EAE4F5;
+    --blanco: #FAF8FF;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}

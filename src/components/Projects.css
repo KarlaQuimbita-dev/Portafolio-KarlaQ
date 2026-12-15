@@ -1,0 +1,56 @@
+.projects {
+    background: var(--lavanda);
+    color: var(--primary);
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.projects h2 {
+    font-size: 2.5rem;
+}
+
+.proyecto {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: var(--blanco);
+    padding: 30px;
+    margin: 40px 0;
+    border-radius: 20px;
+}
+
+.imagen-proyecto {
+    width: 50%;
+    height: 250px;
+    background: #D5C9E7;
+    border-radius: 15px;
+}
+
+.texto-proyecto {
+    width: 50%;
+    text-align: left;
+}
+
+.texto-proyecto h3 {
+    font-size: 1.8rem;
+}
+
+.texto-proyecto p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.texto-proyecto h4 {
+    color: var(--secondary);
+}
+
+@media (max-width: 768px) {
+    .proyecto {
+        flex-direction: column;
+    }
+
+    .imagen-proyecto,
+    .texto-proyecto {
+        width: 100%;
+    }
+}
