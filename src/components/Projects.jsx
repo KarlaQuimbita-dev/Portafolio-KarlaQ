@@ -1,64 +1,63 @@
 import './Projects.css';
+import desarrollo from '../assets/desarrolo.png';
+import bases from '../assets/bases.png';
+import programacion from '../assets/programacion.png';
 
-export default function Projects() {
+const Projects = () => {
     return (
-        <section id="portfolio" className="projects">
-
+        <section className="projects" id="proyectos">
             <h2>Proyectos académicos</h2>
 
-            <p>Trabajos realizados durante mi formación universitaria.</p>
+            <div className="projects-container">
 
-            <div className="proyecto">
+                <div className="project-card">
+                    <div className="foto-project">
+                        <img src={desarrollo} alt="Desarrollo web" />
+                    </div>
 
-                <div className="imagen-proyecto">
-                    {/* Imagen pendiente */}
+                    <div className="project-info">
+                        <h3>Desarrollo web</h3>
+                        <p>
+                            Desarrollo de páginas web utilizando HTML, CSS
+                            y JavaScript, aplicando conocimientos de diseño
+                            y creación de interfaces web.
+                        </p>
+                    </div>
                 </div>
 
-                <div className="texto-proyecto">
-                    <h3>Desarrollo web</h3>
-                    <p>
-                        Participación en proyectos grupales de creación
-                        de páginas web y diseño de interfaces.
-                    </p>
-                    <h4>HTML · CSS · GitHub</h4>
+                <div className="project-card reverse">
+                    <div className="foto-project">
+                        <img src={bases} alt="Bases de datos" />
+                    </div>
+
+                    <div className="project-info">
+                        <h3>Bases de datos</h3>
+                        <p>
+                            Diseño y creación de bases de datos SQL y NoSQL,
+                            aplicando consultas y organización de información
+                            para diferentes proyectos académicos.
+                        </p>
+                    </div>
                 </div>
 
-            </div>
+                <div className="project-card">
+                    <div className="foto-project">
+                        <img src={programacion} alt="Programación" />
+                    </div>
 
-            <div className="proyecto">
-
-                <div className="texto-proyecto">
-                    <h3>Bases de datos</h3>
-                    <p>
-                        Trabajos académicos enfocados en la creación,
-                        organización y consulta de bases de datos.
-                    </p>
-                    <h4>SQL · NoSQL</h4>
-                </div>
-
-                <div className="imagen-proyecto">
-                    {/* Imagenn */}
-                </div>
-
-            </div>
-
-            <div className="proyecto">
-
-                <div className="imagen-proyecto">
-                    {/* Imagenn */}
-                </div>
-
-                <div className="texto-proyecto">
-                    <h3>Programación</h3>
-                    <p>
-                        Desarrollo de soluciones a problemas mediante
-                        algoritmos, lógica y ejercicios de programación.
-                    </p>
-                    <h4>Python</h4>
+                    <div className="project-info">
+                        <h3>Programación</h3>
+                        <p>
+                            Desarrollo de programas y resolución de problemas
+                            mediante la aplicación de lógica de programación
+                            y conocimientos adquiridos durante mi formación.
+                        </p>
+                    </div>
                 </div>
 
             </div>
-
         </section>
     );
-}
+};
+
+export default Projects;

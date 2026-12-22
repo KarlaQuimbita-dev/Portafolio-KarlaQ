@@ -1,4 +1,5 @@
 import './Main.css';
+import hola from '../assets/hola.png';
 
 export const Main = () => {
     return (
@@ -29,7 +30,7 @@ export const Main = () => {
             </div>
 
             <div className="imagen-inicio">
-                {/* Aquí colocaré mi imagen después */}
+                <img src={hola} alt="Presentación personal" />
             </div>
 
         </main>

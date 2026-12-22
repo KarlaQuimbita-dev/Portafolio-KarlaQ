@@ -14,10 +14,18 @@
 }
 
 .imagen-inicio {
-    width: 50%;
-    height: 350px;
-    background: #D5C9E7;
-    border-radius: 20px;
+    width: 330px;
+    height: 280px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.imagen-inicio img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
 .principal__title {

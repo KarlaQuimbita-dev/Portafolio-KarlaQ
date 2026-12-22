@@ -1,46 +1,60 @@
 .about {
-    background: var(--blanco);
-    color: var(--primary);
-    padding: 60px 8%;
-    text-align: center;
+    background-color: #f8f6fc;
+    padding: 60px 20px;
 }
 
 .about h2 {
-    font-size: 2.5rem;
+    text-align: center;
+    font-size: 32px;
+    color: #2d2341;
+    margin-bottom: 50px;
 }
 
-.imagenes-about {
-    display: flex;
-    gap: 30px;
-    margin-top: 40px;
+.about-container {
+    max-width: 1135px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
 }
 
-.caja-about {
-    flex: 1;
+.about-card {
+    text-align: center;
     display: flex;
     flex-direction: column;
 }
 
-.caja-about h3 {
-    color: var(--secondary);
-    font-size: 1.5rem;
+.about-card h3 {
+    color: #654589;
+    font-size: 20px;
+    margin-bottom: 30px;
 }
 
-.caja-about p {
-    font-size: 1.1rem;
+.about-card p {
+    color: #2d2341;
+    font-size: 14px;
     line-height: 1.6;
+    margin-bottom: 20px;
     flex: 1;
 }
 
 .foto-about {
     width: 100%;
-    height: 250px;
-    background: var(--lavanda);
-    border-radius: 15px;
+    height: 200px;
+    background-color: #e7e3f2;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.foto-about img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 @media (max-width: 768px) {
-    .imagenes-about {
-        flex-direction: column;
+    .about-container {
+        grid-template-columns: 1fr;
     }
 }
